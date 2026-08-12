@@ -1,0 +1,16 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  # Pin Node 22 LTS (npm v10) so lifecycle scripts (e.g. esbuild's postinstall)
+  # run normally. Node 24 ships npm v11, which blocks install scripts by default
+  # and breaks Vite's config bundling ("base44 is not defined").
+  NODE_VERSION = "22"
+
+# SPA fallback: serve index.html for client-side routes. Static assets
+# (images, JS, CSS) are served directly — Netlify checks them first.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

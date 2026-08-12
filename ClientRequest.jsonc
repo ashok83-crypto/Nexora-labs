@@ -1,0 +1,86 @@
+{
+  "name": "ClientRequest",
+  "type": "object",
+  "properties": {
+    "request_id": {
+      "type": "string",
+      "description": "Auto-generated human-readable request ID"
+    },
+    "full_name": {
+      "type": "string"
+    },
+    "company_name": {
+      "type": "string"
+    },
+    "email": {
+      "type": "string",
+      "format": "email"
+    },
+    "phone": {
+      "type": "string"
+    },
+    "country": {
+      "type": "string"
+    },
+    "business_type": {
+      "type": "string"
+    },
+    "project_type": {
+      "type": "string"
+    },
+    "budget_range": {
+      "type": "string"
+    },
+    "timeline": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "required_features": {
+      "type": "string"
+    },
+    "reference_websites": {
+      "type": "string"
+    },
+    "preferred_tech_stack": {
+      "type": "string"
+    },
+    "priority_level": {
+      "type": "string",
+      "enum": [
+        "low",
+        "medium",
+        "high",
+        "critical"
+      ],
+      "default": "medium"
+    },
+    "preferred_contact_method": {
+      "type": "string"
+    },
+    "meeting_availability": {
+      "type": "string"
+    },
+    "agreed_to_terms": {
+      "type": "boolean"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "submitted",
+        "reviewing",
+        "approved",
+        "in_progress",
+        "completed"
+      ],
+      "default": "submitted"
+    }
+  },
+  "required": [
+    "full_name",
+    "email",
+    "project_type",
+    "description"
+  ]
+}
